@@ -1,0 +1,14 @@
+{
+  "name": "accessible-eye-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based webcam eye tracker for measuring visuomotor and perceptual skills: saccades, smooth pursuit, fixation stability, reading and visual search.",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

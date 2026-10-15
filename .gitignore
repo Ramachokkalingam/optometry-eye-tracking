@@ -1,0 +1,12 @@
+# Private thesis documents (names, enrolment number)
+resources/
+
+# Participant data exported from the app
+*.csv
+session_*.json
+sessions*.json
+
+# Local tooling
+node_modules/
+.vercel/
+.env*
