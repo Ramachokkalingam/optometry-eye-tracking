@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessible Eye Tracker</title>
+    <meta name="description" content="Webcam eye tracking for measuring saccades, smooth pursuit, fixation stability, reading and visual search." />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#/sessions">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 16c3.6-6.2 8.4-9.3 14-9.3S26.4 9.8 30 16c-3.6 6.2-8.4 9.3-14 9.3S5.6 22.2 2 16z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+          <circle cx="16" cy="16" r="5.2" fill="currentColor" />
+          <circle cx="18" cy="14" r="1.6" fill="var(--surface)" />
+        </svg>
+        <span class="brand-text"><strong>Accessible Eye Tracker</strong><small>Visuomotor &amp; perceptual skills</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/sessions" data-route="sessions">Sessions</a>
+        <a href="#/validation" data-route="validation">Validation</a>
+        <a href="#/settings" data-route="settings">Settings</a>
+        <a href="#/new" data-route="new" class="btn btn-primary">New session</a>
+      </nav>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <div id="stage" hidden>
+      <canvas></canvas>
+      <div class="stage-dom"></div>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript><p style="padding: 24px">This app needs JavaScript.</p></noscript>
+  </body>
+</html>
