@@ -1,0 +1,10 @@
+# Only the app itself is hosted: index.html, css/, js/, assets/
+resources/
+docs/
+tests/
+.claude/
+serve.mjs
+README.md
+*.csv
+session_*.json
+sessions*.json
